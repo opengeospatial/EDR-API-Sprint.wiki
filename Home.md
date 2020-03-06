@@ -6,7 +6,9 @@ The March 18-20 Environmental Data Retrieval (EDR) API Sprint will now be a virt
 
 ### Sprint Hours
 `March 18:  9:00 - 6:00 pm eastern time`
+
 `March 19:  9:00 - 6:00 pm eastern time`
+
 `March 20:  9:00 - 3:00 pm eastern time`
 
 ### Sprint Kickoff Presentation
@@ -17,7 +19,9 @@ The March 18-20 Environmental Data Retrieval (EDR) API Sprint will now be a virt
 This could vary from day to day, but nominally I'll have 3 gotomeeting links set up per day.  We can adjust as needed as well.  These link will be good each day of the sprint.
 
 Topic 1 gotomtg link:  
+
 Topic 2 gotomtg link:
+
 Topic 3 gotomtg link:
 
 ### A look at Day 1 in a nutshell
@@ -29,13 +33,17 @@ Topic 3 gotomtg link:
 
 ### A look at Day 2 activities
 `9:00 am - 9:30 am --> Recap of the previous day's activities and discussion points/issues leading into Day 2 activities`
+
 `9:30 am - 5:30 pm --> Sprint`
+
 `5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 2.  Discuss issues if time permits`
 
 
 ### A look at Day 3 activities
 `9:00 am - 9:30 am --> Recap of the previous day's activities and discussion points leading into Day 3 activities`
+
 `9:30 am - 3:00 pm --> Sprint`
+
 `3:00 pm - 4:30 pm --> Recap overall progress of the sprint.  Capture deliverables`
 
 ### How to facilitate ad-hoc interactions with the developers
