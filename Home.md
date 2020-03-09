@@ -48,3 +48,5 @@ Topic 3 gotomtg link:
 
 ### How to facilitate ad-hoc interactions with the developers
 Discuss with Chris and Dave
+
+Use of glitter:  [EDR API Glitter](https://gitter.im/opengeospatial/Environmental-Data-Retrieval-API?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
