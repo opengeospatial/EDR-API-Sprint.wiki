@@ -29,14 +29,14 @@ Topic 3 gotomtg link:
 
 `10:30 am - 5:30 pm -->  Sprint`
 
-`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 1.  Discuss issues if time permits`
+`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 1.  Discuss issues if time permits.  Let's be flexible`
 
 ### A look at Day 2 activities
 `9:00 am - 9:30 am --> Recap of the previous day's activities and discussion points/issues leading into Day 2 activities`
 
 `9:30 am - 5:30 pm --> Sprint`
 
-`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 2.  Discuss issues if time permits`
+`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 2.  Discuss issues if time permits.  Let's be flexible`
 
 
 ### A look at Day 3 activities
