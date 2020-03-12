@@ -1,5 +1,3 @@
-# Possible sources of data 
-
 The Cloud providers host a variety of useful datasets:
 
 ## Amazon AWS 
