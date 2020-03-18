@@ -19,13 +19,36 @@ GotoMeeting: https://www4.gotomeeting.com/join/829451605
 ### GoTo Meeting links
 This could vary from day to day, but nominally I'll have 3 gotomeeting links set up per day.  We can adjust as needed as well.  These link will be good each day of the sprint.
 
+**Day 1**
 Topic 1 gotomtg link: https://www.gotomeeting.com/join/445534685  
 
 Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
 
-Topic 3 gotomtg link:
+Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/join/960023021
+
+End of Day discussion:  https://www4.gotomeeting.com/join/905645413
+
+**Day 2**
+Start of day discussions:  https://www4.gotomeeting.com/join/853335853
+
+Topic 1 gotomtg link: https://www.gotomeeting.com/join/445534685  
+
+Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
 
 Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/join/960023021
+
+End of Day discussion:  https://www4.gotomeeting.com/join/905645413
+
+**Day 3**
+Start of day discussions:  https://www4.gotomeeting.com/join/853335853
+
+Topic 1 gotomtg link: https://www.gotomeeting.com/join/445534685  
+
+Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
+
+Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/join/960023021
+
+End of Day discussion:  https://www4.gotomeeting.com/join/905645413
 
 ### A look at Day 1 in a nutshell
 `9:00 am - 10:30 am -->  A review of the kickoff slides`
