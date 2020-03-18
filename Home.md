@@ -13,7 +13,8 @@ The March 18-20 Environmental Data Retrieval (EDR) API Sprint will now be a virt
 
 ### Sprint Kickoff Presentation
 
-[EDR API Sprint Kickoff Slides](https://docs.google.com/presentation/d/1vU8O7dnkima9Vch_T0ebECV5RRjSw-8Kuox15gN2Z4k)
+[EDR API Sprint Kickoff Slides](https://docs.google.com/presentation/d/1vU8O7dnkima9Vch_T0ebECV5RRjSw-8Kuox15gN2Z4k)  
+GotoMeeting: https://www4.gotomeeting.com/join/829451605  
 
 ### GoTo Meeting links
 This could vary from day to day, but nominally I'll have 3 gotomeeting links set up per day.  We can adjust as needed as well.  These link will be good each day of the sprint.
