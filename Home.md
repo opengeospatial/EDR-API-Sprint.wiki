@@ -25,12 +25,14 @@ Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
 
 Topic 3 gotomtg link:
 
+Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/join/960023021
+
 ### A look at Day 1 in a nutshell
 `9:00 am - 10:30 am -->  A review of the kickoff slides`
 
 `10:30 am - 5:30 pm -->  Sprint`
 
-`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 1.  Discuss issues if time permits.  Let's be flexible`
+`5:30 pm - 6:00 pm --> Wrap up and discussion of progress on day 1.  Discuss issues if time permits.  Let's be flexible`  https://www.gotomeeting.com/join/905645413 
 
 ### A look at Day 2 activities
 `9:00 am - 9:30 am --> Recap of the previous day's activities and discussion points/issues leading into Day 2 activities`
