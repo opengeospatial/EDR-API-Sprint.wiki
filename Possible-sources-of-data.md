@@ -38,3 +38,5 @@ Documentation on the query functionality available using the HTTP Get interface 
 https://github.com/awesomedata/awesome-public-datasets
 
 https://data.europa.eu/euodp/en/data/
+
+https://eccc-msc.github.io/open-data/msc-data/readme_en/
