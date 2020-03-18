@@ -19,9 +19,9 @@ GotoMeeting: https://www4.gotomeeting.com/join/829451605
 ### GoTo Meeting links
 This could vary from day to day, but nominally I'll have 3 gotomeeting links set up per day.  We can adjust as needed as well.  These link will be good each day of the sprint.
 
-Topic 1 gotomtg link:  
+Topic 1 gotomtg link: https://www.gotomeeting.com/join/445534685  
 
-Topic 2 gotomtg link:
+Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
 
 Topic 3 gotomtg link:
 
