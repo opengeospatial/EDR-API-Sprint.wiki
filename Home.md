@@ -9,7 +9,7 @@ The March 18-20 Environmental Data Retrieval (EDR) API Sprint will now be a virt
 
 `March 19:  9:00 - 6:00 pm eastern time`
 
-`March 20:  9:00 - 3:00 pm eastern time`
+`March 20:  9:00 - 6:30 pm eastern time`
 
 ### Sprint Kickoff Presentation
 
@@ -48,7 +48,7 @@ Topic 2 gotomtg link: https://www.gotomeeting.com/join/694001805
 
 Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/join/960023021
 
-End of Day discussion:  https://www4.gotomeeting.com/join/905645413
+End of Day discussion:   https://www.gotomeeting.com/join/573789645
 
 ### A look at Day 1 in a nutshell
 `9:00 am - 10:30 am -->  A review of the kickoff slides`
@@ -68,9 +68,9 @@ End of Day discussion:  https://www4.gotomeeting.com/join/905645413
 ### A look at Day 3 activities
 `9:00 am - 9:30 am --> Recap of the previous day's activities and discussion points leading into Day 3 activities`
 
-`9:30 am - 3:00 pm --> Sprint`
+`9:30 am - 5:00 pm --> Sprint`
 
-`3:00 pm - 4:30 pm --> Recap overall progress of the sprint.  Capture deliverables`
+`5:00 pm - 6:30 pm --> Recap overall progress of the sprint.  Capture deliverables`
 
 ### How to facilitate ad-hoc interactions with the developers
 Discuss with Chris and Dave
