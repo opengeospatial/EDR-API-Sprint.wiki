@@ -40,7 +40,7 @@ Talk to the organisers, general discussions, etc:  https://www.gotomeeting.com/j
 End of Day discussion:  https://www4.gotomeeting.com/join/905645413
 
 **Day 3**
-Start of day discussions:  https://www4.gotomeeting.com/join/853335853
+Start of day discussions:  https://www.gotomeeting.com/join/960023021
 
 Topic 1 gotomtg link: https://www.gotomeeting.com/join/445534685  
 
