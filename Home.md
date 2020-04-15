@@ -76,3 +76,11 @@ End of Day discussion:   https://www.gotomeeting.com/join/573789645
 Discuss with Chris and Dave
 
 Use of glitter:  [EDR API Glitter](https://gitter.im/opengeospatial/Environmental-Data-Retrieval-API?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+
+Publicly accessible EDR API implementations
+* Uk Met Office: http://labs.metoffice.gov.uk/edr/
+  * Available data offered (Metars, GFS, NDFD, UK Global Model data, Open Streetmap, DEM)
+* NWS:https://data-api.mdl.nws.noaa.gov/EDR-API
+  * Available data offered (Metars, Tafs, GFS, NAM, NDFD)
+
+
